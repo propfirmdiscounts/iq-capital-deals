@@ -1,6 +1,6 @@
 # IQ Capital Discount Code, Deals History & Dataset
 
-As of December 2026, the verified IQ Capital discount code is PFD1 — 80% OFF, which can be applied on the checkout page anytime. The newest is "80% Off Everything Plus Door 1 Refund (code PFD1)".
+As of December 2026, the verified IQ Capital discount code is PFD1 — 80% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 80% Off, Third Instant Free (code PFD1)".
 
 > IQ Capital was built by traders, for traders. Our mission is simple: give skilled traders fair access to real capital — without hidden rules, moving targets, or gimmicks. We believe trading should be an opportunity, not a trap.
 > Entry starts at $9. Prove your edge in a single-phase Challenge, or skip it entirely with Instant Funding. Either way you end up trading our capital — funded accounts up to $200,000, and up to $2,000,000 across a maximum of 10 accounts.
@@ -17,7 +17,7 @@ As of December 2026, the verified IQ Capital discount code is PFD1 — 80% OFF, 
 - Code: PFD1
 - Discount: 80% off (what the code takes off the firm's newest deal; it applies to every IQ Capital deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-01
+- Last deal published: 2026-12-22
 - Trustpilot: [4.6/5 (767 reviews)](https://www.trustpilot.com/review/iqcapital.io)
 - GitHub repository: [IQ Capital Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/iq-capital-deals)
 - Activate: [Activate IQ Capital Discount Code](https://propfirmdiscount.com/go/iq-capital)
@@ -25,15 +25,15 @@ As of December 2026, the verified IQ Capital discount code is PFD1 — 80% OFF, 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [IQ Capital API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest IQ Capital deal: 80% Off Everything Plus Door 1 Refund (code PFD1)
+## Latest IQ Capital deal: Christmas 80% Off, Third Instant Free (code PFD1)
 
-- Published: 2026-12-01
-- Offer ends: 2026-12-02 17:59 (ended)
+- Published: 2026-12-22
+- Offer ends: 2026-12-22
 - Offer: 80% off
-- Event: Flash Sale
-- Scope: Everything (Discount); All Challenges Including Flex, All Instant Funding Accounts (Door 1 Refund And Giveaway)
+- Event: Christmas
+- Scope: Everything, Instant Funding Advent Ticket 22 December
 - Code: PFD1
-- Deal page: [IQ Capital Deal Page](https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/)
+- Deal page: [IQ Capital Deal Page](https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/)
 
 ## IQ Capital Discount Code & Deals History FAQ
 
@@ -47,18 +47,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current IQ Capital deal?**
 
-**80% Off Everything Plus Door 1 Refund (code PFD1)** — published 2026-12-01. Offer ends: 2026-12-02 17:59 (ended). The offer is 80% off.
+**Christmas 80% Off, Third Instant Free (code PFD1)** — published 2026-12-22. Offer ends: 2026-12-22. The offer is 80% off.
 
 ---
 
 ## IQ Capital Deals History
 
-Total deals tracked: **4**
+Total deals tracked: **5**
 
-### 2026 (4 deals)
+### 2026 (5 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-22 | IQ Capital: Christmas 80% Off, Third Instant Free (code PFD1) | 80% off | 2026-12-22 | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/) |
 | 2026-12-01 | IQ Capital: 80% Off Everything Plus Door 1 Refund (code PFD1) | 80% off | 2026-12-02 17:59 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-80-off-advent-door-1-refund/) |
 | 2026-11-16 | IQ Capital: 85% Off Flex Accounts in Black Week Extension (code PFD1) | 85% off | 2026-11-20 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-black-week-extended/) |
 | 2026-11-09 | IQ Capital: 85% Off Flex, Challenges and Instant Funding (code PFD1) | 85% off | 2026-11-13 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-challenges-black-week/) |
