@@ -1,0 +1,8 @@
+# IQ Capital Discount Code & Deals History
+
+This dataset tracks historical deal observations for IQ Capital from PropFirmDiscount.com.
+
+Standing exclusive discount code: PFD1 (80%)
+Works any time on all IQ Capital challenges and accounts.
+
+Prop firm page: https://propfirmdiscount.com/prop-firm/iq-capital/
