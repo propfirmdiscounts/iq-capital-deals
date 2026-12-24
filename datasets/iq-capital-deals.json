@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 14180,
+    "title": "Advent Dec 24, 80% Off, 4th Free (code PFD1)",
+    "offer_type": "deal",
+    "discount_value": "80%",
+    "scope": [
+      "Everything All December, Dec 24 Buy 3 Get 4Th Free, Giveaway Entry With Every Purchase Today"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-24",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/",
+    "prop_firm": "IQ Capital",
+    "prop_firm_slug": "iq-capital",
+    "standing_code": "PFD1",
+    "standing_discount": "80%",
+    "activation_link": "https://propfirmdiscount.com/go/iq-capital",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/iq-capital/",
+    "code": "PFD1",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 14082,
     "title": "Advent Dec 23 80% Off, 4th Free (code PFD1)",
     "offer_type": "deal",
