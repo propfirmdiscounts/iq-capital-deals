@@ -28,7 +28,7 @@ As of December 2026, the verified IQ Capital discount code is PFD1 — 80% OFF, 
 ## Latest IQ Capital deal: Advent Dec 24, 80% Off, 4th Free (code PFD1)
 
 - Published: 2026-12-24
-- Offer ends: 2026-12-24
+- Offer ends: 2026-12-24 (ended)
 - Offer: 80% off
 - Event: Christmas
 - Scope: Everything All December, Dec 24 Buy 3 Get 4Th Free, Giveaway Entry With Every Purchase Today
@@ -47,7 +47,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current IQ Capital deal?**
 
-**Advent Dec 24, 80% Off, 4th Free (code PFD1)** — published 2026-12-24. Offer ends: 2026-12-24. The offer is 80% off.
+**Advent Dec 24, 80% Off, 4th Free (code PFD1)** — published 2026-12-24. Offer ends: 2026-12-24 (ended). The offer is 80% off.
 
 ---
 
@@ -59,7 +59,7 @@ Total deals tracked: **8**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-24 | IQ Capital: Advent Dec 24, 80% Off, 4th Free (code PFD1) | 80% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/) |
+| 2026-12-24 | IQ Capital: Advent Dec 24, 80% Off, 4th Free (code PFD1) | 80% off | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-24-80-off-buy-3-get-4th-free/) |
 | 2026-12-23 | IQ Capital: Advent Dec 23 80% Off, 4th Free (code PFD1) | 80% off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-advent-dec-23-buy-3-get-4th-free/) |
 | 2026-12-22 | IQ Capital: Christmas 80% Off, Third Instant Free (code PFD1) | 80% off | 2026-12-22 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-christmas-80-off-instant-advent/) |
 | 2026-12-22 | IQ Capital: Giveaway 3 x $100,000 Accounts (code PFD1) | 3 x $100,000 Accounts | 2026-12-28 | Christmas | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-giveaway-3-100k-accounts/) |
